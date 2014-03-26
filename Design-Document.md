@@ -39,3 +39,6 @@
 * ResponseHandler
       * Responsibility: Gets a valid response from the runner and handles it by running a set of test cases
 * TestCase Handler 
+
+## Flow Chart
+![Design Flow Chart](http://drp.io/files/53331670f08ff.png)
