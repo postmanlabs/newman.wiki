@@ -1,4 +1,4 @@
-The `request` object available in tests. The following properties are available on that object - 
+The `request` object available is now available in tests. The following properties are available on that object - 
 
 - url: `string` - the final URL that the request is sent for
 - headers: `object` - Javascript object as a key-value pair
