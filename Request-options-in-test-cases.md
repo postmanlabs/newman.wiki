@@ -3,6 +3,6 @@ The `request` object available is now available in tests. The following properti
 - url: `string` - the final URL that the request is sent for
 - headers: `object` - Javascript object as a key-value pair
 - dataMode: `string` - One of `raw`, `params` and `urlencoded`
-- data: `json`
+- data: `object` - Javascript object as a key-value pair
 
-All values in data are strings. For example, form data of name = 'foo' and age = 10 will give you a json object like so `{ name: 'foo', age: '10' }`
+All values in `request.data` are strings. For example, form data of name = 'foo' and age = 10 will give you a json object like so `{ name: 'foo', age: '10' }`. Do remember to use a double equality when testing integers or type cast them explicitly before using strong equality. 
