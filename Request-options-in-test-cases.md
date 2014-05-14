@@ -2,6 +2,7 @@ The `request` object available is now available in tests. The following properti
 
 - url: `string` - the final URL that the request is sent for
 - headers: `object` - Javascript object as a key-value pair
+- method: `string` - HTTP request method (GET/POST)
 - dataMode: `string` - One of `raw`, `params` and `urlencoded`
 - data: `object` - Javascript object as a key-value pair
 
