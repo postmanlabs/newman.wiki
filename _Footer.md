@@ -1,0 +1,2 @@
+Windows系统：
+1，Newman放入Jenkins，运行构建时在Jenkins控制台，中文显示乱码；在本地运行Newman没有乱码；经查看是Newman或者nodejs在Jenkins的控制台编码有问题，望告知是什么原因，请发我邮箱，不胜感激
