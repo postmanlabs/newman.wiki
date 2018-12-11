@@ -1,1 +1,0 @@
-[Design Document for Newman](https://github.com/a85/Newman/wiki/Design-Document)
